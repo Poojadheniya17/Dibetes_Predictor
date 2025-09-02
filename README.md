@@ -18,7 +18,7 @@ This project uses a **Machine Learning model** trained on the Pima Indians Diabe
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - **Frontend:** HTML, CSS, Bootstrap
 - **Backend:** Flask (Python)
 - **Machine Learning:** Scikit-learn, Pandas, NumPy
@@ -50,12 +50,12 @@ The dataset used is the **Pima Indians Diabetes Dataset** from Kaggle.
 
 ##  Installation & Usage
 
-### 1️ Clone the repository
+### 1️)Clone the repository
 ```bash
 git clone https://github.com/your-username/diabetes-predictor.git
 cd diabetes-predictor
 ```
-### 2️ Create and activate virtual environment
+### 2️)Create and activate virtual environment
 ```bash
 python -m venv venv
 ```
@@ -67,17 +67,17 @@ venv\Scripts\activate
 ```bash
 source venv/bin/activate
 ```
-### Install dependencies
+### 3)Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the flask 
+### 4)Run the flask 
 ```bash
 python app.py
 ```
 
-### Open the app in your browser
+### 5)Open the app in your browser
 ```
 http://127.0.0.1:5000/
 ```
@@ -94,6 +94,7 @@ Pooja Dheniya
 Email: poojadheniya@gmail.com
 
 GitHub: https://github.com/Poojadheniya17
+
 
 
 
